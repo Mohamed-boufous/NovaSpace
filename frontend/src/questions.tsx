@@ -7,8 +7,8 @@ const QUESTIONS: Question[] = [
     prompt: "Which hypothesis best explains how the Moon was formed?",
     options: [
       { id: "a", text: "Fission Hypothesis" },
-      { id: "b", text: "Capture Hypothesis", correct: true },
-      { id: "c", text: "Giant Impact Hypothesis" },
+      { id: "b", text: "Capture Hypothesis" },
+      { id: "c", text: "Giant Impact Hypothesis", correct: true },
       { id: "d", text: "Other" },
     ],
   },
